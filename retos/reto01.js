@@ -18,6 +18,19 @@ const esClienteFrecuente = true;
 
 const envioGratis = true;
 
+if (cantidad >= 10) {
+    console.log("Mayorista");
+} else if (cantidad >= 5) {
+    console.log("Mediana");
+} else {
+    console.log("Detal");
+}
+
+const tipo = cantidad >= 10 ? "mayorista" : "al detal";
+
+for (let dia = 1; dia <= 7; dia++) {
+    console.log(`Dia ${dia}`);
+}
 
 
 console.log(`producto: ${nombre}`);
