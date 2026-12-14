@@ -29,3 +29,18 @@ if (cantidad >= 10) {
 }
 
 console.log(`Cantidad: ${cantidad} | Descuento: ${porcentaje}% | Compra ${tipo}`);
+function calcularSubtotal(precio, cantidad) {
+    return precio * cantidad;
+}
+
+calcularSubtotal(8500, 3);
+
+const formatearPesos = (valor) => `$${valor}`;
+
+try {
+    throw new Error("Algo salio mal");
+
+} catch (error) {
+    console.log(error.message); // Algo salio mal
+}
+
